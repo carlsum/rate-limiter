@@ -9,6 +9,27 @@ Lock-free, in-process rate limiting for the JVM, with no runtime dependencies.
 - **Per-key limiting** (per user, API key or IP) with eviction that is safe while requests are in flight.
 - **Exact `retryAfter`** on every denial, ready for HTTP `429` + `Retry-After` responses.
 
+## Installation
+
+Published through [JitPack](https://jitpack.io/#carlsum/rate-limiter). Requires Java 17+.
+
+```xml
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
+<dependency>
+  <groupId>com.github.carlsum</groupId>
+  <artifactId>rate-limiter</artifactId>
+  <version>v0.1.0</version>
+</dependency>
+```
+
+## Usage
+
 ```java
 RateLimiter limiter = RateLimiter.tokenBucket(RateLimit.perSecond(100).withBurst(20));
 
