@@ -24,7 +24,7 @@ Published through [JitPack](https://jitpack.io/#carlsum/rate-limiter). Requires 
 <dependency>
   <groupId>com.github.carlsum</groupId>
   <artifactId>rate-limiter</artifactId>
-  <version>v0.1.0</version>
+  <version>v0.1.1</version>
 </dependency>
 ```
 
